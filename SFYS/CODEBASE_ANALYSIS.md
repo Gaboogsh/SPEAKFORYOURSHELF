@@ -454,5 +454,4 @@ If you're seeing a Firebase dialog, that's a different service. Your app uses **
 ---
 
 **Last Updated**: 2025-01-27
-**Analysis By**: AI Code Assistant
 
