@@ -12,6 +12,8 @@ SFYS gives readers one place to discover books, organize a personal library, sav
 - Search and import books from the Gutendex API
 - Maintain a personal shelf and reading library
 - Read books with page and scroll modes
+- Listen to a page or the full book with text-to-speech playback
+- Tap any passage to start audiobook-style reading from that exact position
 - Save quotations and personal notes
 - Create community posts and comments
 - Manage a cart and book orders
@@ -26,6 +28,12 @@ SFYS gives readers one place to discover books, organize a personal library, sav
 - Gutendex book API
 - AVFoundation text-to-speech
 - Xcode project and iOS asset catalogs
+
+## Reader Experience
+
+The reader supports both paginated and continuous-scroll reading. It also includes text-to-speech playback with pause, resume, and playback-rate controls.
+
+Users can tap a specific passage in the reader to begin narration from that point, similar to returning to a chosen position in an audiobook. Selected text can also be read aloud or saved as a quotation with optional notes.
 
 ## Project Structure
 
